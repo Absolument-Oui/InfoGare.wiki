@@ -1,0 +1,1 @@
+# Fiche technique de l'édition de l'écran des informations
