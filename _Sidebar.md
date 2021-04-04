@@ -5,3 +5,4 @@ Tutoriel pas-à-pas :
 Fiches techniques : 
 * [Page d'accueil](https://github.com/FloYoutube54/InfoGares/wiki/Fiche-technique-%7C-Page-d'accueil)
 * [Edition de l'écran des départs](https://github.com/FloYoutube54/InfoGares/wiki/Fiche-technique-%7C-Edition-de-l'%C3%A9cran-des-d%C3%A9parts)
+* [Edition de l'écran des informations](https://github.com/FloYoutube54/InfoGares/wiki/Fiche-technique-%7C-Edition-de-l'%C3%A9cran-des-informations)
