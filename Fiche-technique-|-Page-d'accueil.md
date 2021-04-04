@@ -2,6 +2,10 @@
 
 ![Page d'accueil](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_1.png)
 
+[[1]](#1-ruban)
+[[2]](#2-liste-des-trains)
+[[3]](#3-menu)
+
 ## 1. Ruban
 
 ### Onglet _Accueil_ : 
