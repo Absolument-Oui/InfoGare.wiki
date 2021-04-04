@@ -8,4 +8,4 @@ Si vous souhaitez approfondir vos connaissances du logiciels, veuillez lire le *
 
 ***
 
-Si ce manuel ne suffit pas ou que vous avez une erreur inconnue, n'hésitez pas à demander plus d'aide [ici](https://github.com/FloYoutube54/InfoGares/issues/new)
+**Si ce manuel ne suffit pas ou que vous avez une erreur inconnue, n'hésitez pas à demander plus d'aide [ici](https://github.com/FloYoutube54/InfoGares/issues/new)**
