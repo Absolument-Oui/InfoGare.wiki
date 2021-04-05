@@ -1,6 +1,6 @@
 # Fiche technique de la page d'accueil
 
-![Page d'accueil](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_1.png)
+![Page d'accueil](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech1_1.png)
 
 [[1]](#1-ruban)
 [[2]](#2-liste-des-trains)
@@ -10,7 +10,7 @@
 
 ### Onglet _Accueil_ : 
 
-![Onglet Accueil](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_2.png)
+![Onglet Accueil](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech1_2.png)
 
 **_Nouvelle gare_** : Crée un fichier .infogare qui contiendra toutes les données de la gare
 
@@ -18,7 +18,7 @@
 
 ### Onglet _Infogares_ : 
 
-![Onglet Infogares](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_3.png)
+![Onglet Infogares](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech1_3.png)
 
 **_Editer l'écran des départs_** : Ouvre la fenêtre d'édition de l'écran des départs (voir fiche technique dédiée)
 
@@ -28,7 +28,7 @@
 
 ### Onglet _Infotrains_
 
-![Onglet Infotrains](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_4.png)
+![Onglet Infotrains](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech1_4.png)
 
 **_Nouveau train_** : Ouvre la fenêtre de création de train (voir fiche technique dédiée)
 
@@ -37,7 +37,7 @@
 
 ## 2. Liste des trains
 
-![Liste des trains](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_5.png)
+![Liste des trains](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech1_5.png)
 
 **_Numéro du train_** : Affiche le numéro du train
 
@@ -51,7 +51,7 @@ _**Retard_** : Affiche les informations sur le retard du train (à l'heure, reta
 
 ## 3. Menu
 
-![Menu](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech1_6.png)
+![Menu](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech1_6.png)
 
 **_Nouvelle gare_** : Crée un fichier .infogare qui contiendra toutes les données de la gare
 
