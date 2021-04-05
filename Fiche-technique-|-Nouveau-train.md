@@ -1,6 +1,6 @@
 # Fiche technique de la création d'un train
 
-![Fenêtre de création d'un train](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech4_1.png)
+![Fenêtre de création d'un train](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech4_1.png)
 
 **_Numéro du train_** : Numéro du train,. Obligatoire
 
