@@ -1,6 +1,6 @@
 # Fiche technique de l'édition de l'écran des informations
 
-![Fenêtre d'édition de l'écran des informations](https://github.com/FloYoutube54/InfoGares/blob/wiki/FicheTech3_1.png)
+![Fenêtre d'édition de l'écran des informations](https://github.com/FloYoutube54/InfoGares/blob/wiki/Images/FicheTech3_1.png)
 
 **_Texte d'informations_** : Texte affiché sur l'écran et en bannière de l'écran des départs
 
