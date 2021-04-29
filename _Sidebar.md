@@ -11,3 +11,4 @@ Fiches techniques :
 
 # Version Web
 * [1. Tutoriel de la version Web](https://github.com/Absolument-Oui/InfoGares/wiki/1.-Tutoriel-de-la-version-Web)
+* [2. Créer un train](https://github.com/Absolument-Oui/InfoGares/wiki/2.-Cr%C3%A9er-un-train)
