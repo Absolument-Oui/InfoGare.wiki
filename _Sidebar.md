@@ -12,3 +12,6 @@ Fiches techniques :
 # Version Web
 * [1. Tutoriel de la version Web](https://github.com/Absolument-Oui/InfoGares/wiki/1.-Tutoriel-de-la-version-Web)
 * [2. Créer un train](https://github.com/Absolument-Oui/InfoGares/wiki/2.-Cr%C3%A9er-un-train)
+
+# API
+* [Introduction à l'API](https://github.com/Absolument-Oui/InfoGare/wiki/Introduction-%C3%A0-l'API-InfoGare)
